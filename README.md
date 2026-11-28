@@ -1,5 +1,7 @@
 # Yoto Offline Player (Android Tablet)
 
+> **AI Disclaimer:** This project was built using AI-assisted "vibe coding". Use at your own risk, review the code before deploying, and expect rough edges.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A kid-safe, touch-first Android tablet client (`com.homelab.yototablet`) for listening to playlists from a self-hosted LAN Yoto Hub API, with automatic network refresh and full local offline caching so every static playlist works reliably away from home.
